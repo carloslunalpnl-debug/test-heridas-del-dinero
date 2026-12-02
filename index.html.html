@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Escáner de Heridas del Dinero | Diagnóstico Interactivo</title>
+
+  <!-- Etiquetas Open Graph para previsualización en WhatsApp y Facebook -->
+  <meta property="og:title" content="Escáner de Heridas del Dinero | Diagnóstico Interactivo" />
+  <meta property="og:description" content="Descubre en 3 minutos qué patrón inconsciente está frenando tus ingresos, tus cobros o tus gastos." />
+  <meta property="og:image" content="https://i.postimg.cc/bvJKdmwn/image-20261201-171814-cambia-la-mueca-corriendo-a-una-versin-adulta-prof-cambia-la-mujer-adulta-prof.jpg" />
+  <meta property="og:image:secure_url" content="https://i.postimg.cc/bvJKdmwn/image-20261201-171814-cambia-la-mueca-corriendo-a-una-versin-adulta-prof-cambia-la-mujer-adulta-prof.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:type" content="website" />
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Escáner de Heridas del Dinero | Diagnóstico Interactivo" />
+  <meta name="twitter:description" content="Descubre en 3 minutos qué patrón inconsciente está frenando tus ingresos, tus cobros o tus gastos." />
+  <meta name="twitter:image" content="https://i.postimg.cc/bvJKdmwn/image-20261201-171814-cambia-la-mueca-corriendo-a-una-versin-adulta-prof-cambia-la-mujer-adulta-prof.jpg" />
+
+  <!-- Tipografía Google Fonts: Inter & Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FAF7F2',
+            sand: '#E8E0D5',
+            forest: '#1B4332',
+            forestLight: '#2D6A4F',
+            gold: '#C59B27',
+            goldSoft: '#F6EED9',
+            charcoal: '#1F2933',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF7F2;
+      color: #1F2933;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .fade-in {
+      animation: fadeIn 0.32s ease-out forwards;
+    }
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .option-btn {
+      transition: all 0.16s ease;
+    }
+    .option-btn:active {
+      transform: scale(0.985);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between antialiased selection:bg-forest selection:text-white">
+
+  <!-- Barra superior minimalista -->
+  <header class="w-full border-b border-sand bg-white/80 backdrop-blur-sm sticky top-0 z-20">
+    <div class="max-w-xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-2.5 h-2.5 rounded-full bg-gold"></span>
+        <span class="text-xs font-semibold tracking-wider uppercase text-forest">Bono Interactivo del Kit</span>
+      </div>
+      <span class="text-xs text-charcoal/60 font-medium">Carlos Luna · Método MAPA</span>
+    </div>
+  </header>
+
+  <!-- Contenedor principal -->
+  <main class="w-full max-w-xl mx-auto px-4 py-6 sm:py-8 flex-1">
+
+    <!-- ==================== PANTALLA 1: PORTADA ==================== -->
+    <section id="screen-welcome" class="fade-in">
+      <div class="bg-white border border-sand rounded-2xl shadow-sm overflow-hidden">
+        <!-- Imagen de carátula -->
+        <div class="relative aspect-[16/10] w-full bg-sand/40 overflow-hidden">
+          <img
+            src="https://i.postimg.cc/bvJKdmwn/image-20261201-171814-cambia-la-mueca-corriendo-a-una-versin-adulta-prof-cambia-la-mujer-adulta-prof.jpg"
+            alt="Escáner de Heridas del Dinero"
+            class="w-full h-full object-cover"
+            onerror="this.onerror=null; this.src='https://placehold.co/1200x630/1B4332/FAF7F2?text=Esc%C3%A1ner+de+Heridas+del+Dinero';"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/55 via-black/15 to-transparent flex items-end p-4 sm:p-5">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-gold text-white shadow-sm">
+              Diagnóstico Express · 3 Minutos
+            </span>
+          </div>
+        </div>
+
+        <!-- Contenido de bienvenida -->
+        <div class="p-5 sm:p-7">
+          <p class="text-xs font-semibold uppercase tracking-widest text-gold mb-1.5">
+            Kit: El freno invisible que hace que el dinero se te escape
+          </p>
+          <h1 class="font-serif text-2xl sm:text-3xl font-bold text-forest leading-tight mb-3">
+            Escáner de Heridas del Dinero
+          </h1>
+          <p class="text-sm sm:text-base text-charcoal/80 leading-relaxed mb-5">
+            Responde con honestidad estas <strong>50 afirmaciones rápidas</strong> (divididas en 5 bloques) para descubrir cuál de los 5 frenos invisibles —<strong>Rechazo, Abandono, Humillación, Traición o Injusticia</strong>— está saboteando tus ingresos, tus cobros o tus gastos.
+          </p>
+
+          <!-- Indicadores rápidos -->
+          <div class="grid grid-cols-3 gap-2.5 mb-6 text-center">
+            <div class="bg-cream border border-sand rounded-xl p-2.5">
+              <div class="text-base font-bold text-forest">50</div>
+              <div class="text-[11px] text-charcoal/70 leading-tight">Afirmaciones</div>
+            </div>
+            <div class="bg-cream border border-sand rounded-xl p-2.5">
+              <div class="text-base font-bold text-forest">3 min</div>
+              <div class="text-[11px] text-charcoal/70 leading-tight">Duración aprox.</div>
+            </div>
+            <div class="bg-cream border border-sand rounded-xl p-2.5">
+              <div class="text-base font-bold text-forest">100%</div>
+              <div class="text-[11px] text-charcoal/70 leading-tight">Ruta en tu Kit</div>
+            </div>
+          </div>
+
+          <!-- Campo opcional de nombre -->
+          <div class="mb-5">
+            <label for="user-name" class="block text-xs font-semibold text-charcoal/80 mb-1.5">
+              Tu nombre (opcional, para personalizar tu diagnóstico):
+            </label>
+            <input
+              type="text"
+              id="user-name"
+              placeholder="Ej. Laura"
+              maxlength="40"
+              class="w-full px-4 py-3 rounded-xl border border-sand bg-cream/60 text-charcoal placeholder:text-charcoal/40 focus:outline-none focus:ring-2 focus:ring-forest/30 focus:border-forest text-sm"
+            />
+          </div>
+
+          <!-- Botón principal -->
+          <button
+            id="btn-start"
+            type="button"
+            class="w-full py-4 px-6 rounded-xl bg-forest hover:bg-forestLight text-white font-semibold text-base shadow-md transition flex items-center justify-center gap-2 cursor-pointer"
+          >
+            <span>Comenzar mi diagnóstico</span>
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+            </svg>
+          </button>
+
+          <!-- Botón discreto modo demo -->
+          <div class="mt-4 pt-3 border-t border-sand/70 flex items-center justify-between text-xs text-charcoal/55">
+            <span>Contesta según lo que vives hoy, no como quisieras ser.</span>
+            <button
+              id="btn-demo"
+              type="button"
+              class="underline hover:text-forest transition ml-2 shrink-0 cursor-pointer"
+              title="Rellena respuestas de ejemplo para ver la pantalla final"
+            >
+              Modo demo (llenar rápido)
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PANTALLA 2: CUESTIONARIO ==================== -->
+    <section id="screen-quiz" class="hidden fade-in">
+      <!-- Barra de progreso -->
+      <div class="bg-white border border-sand rounded-2xl p-4 sm:p-5 mb-4 shadow-sm">
+        <div class="flex items-center justify-between text-xs font-semibold mb-2">
+          <span id="block-label" class="text-forest uppercase tracking-wide">Bloque 1 de 5: Relación con el merecimiento</span>
+          <span id="progress-counter" class="text-charcoal/70">Pregunta 1 de 50 · 2%</span>
+        </div>
+        <div class="w-full h-2.5 bg-cream rounded-full overflow-hidden border border-sand/70">
+          <div id="progress-bar" class="h-full bg-forest rounded-full transition-all duration-300" style="width: 2%;"></div>
+        </div>
+      </div>
+
+      <!-- Tarjeta de pregunta -->
+      <div id="question-card" class="bg-white border border-sand rounded-2xl p-5 sm:p-7 shadow-sm">
+        <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-goldSoft text-charcoal text-xs font-semibold mb-4">
+          <span id="question-number-badge">Afirmación #1</span>
+        </div>
+
+        <h2 id="question-text" class="text-lg sm:text-xl font-semibold text-charcoal leading-snug mb-6 min-h-[4.25rem]">
+          Cargando afirmación...
+        </h2>
+
+        <!-- Botones de escala 1 a 5 -->
+        <div id="options-container" class="space-y-2.5">
+          <!-- Generado dinámicamente por JS -->
+        </div>
+
+        <!-- Navegación inferior -->
+        <div class="mt-6 pt-4 border-t border-sand flex items-center justify-between">
+          <button
+            id="btn-prev"
+            type="button"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-medium text-charcoal/75 hover:text-forest hover:bg-cream transition disabled:opacity-35 disabled:pointer-events-none cursor-pointer"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+            </svg>
+            <span>Anterior</span>
+          </button>
+
+          <span class="text-[11px] text-charcoal/50">Toca una opción para avanzar</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PANTALLA 3: RESULTADOS ==================== -->
+    <section id="screen-results" class="hidden fade-in space-y-5">
+      <!-- Encabezado de resultados -->
+      <div class="bg-white border border-sand rounded-2xl p-5 sm:p-7 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-goldSoft text-charcoal">
+            Diagnóstico Completado
+          </span>
+          <span id="result-date" class="text-xs text-charcoal/55"></span>
+        </div>
+
+        <h2 id="result-greeting" class="font-serif text-2xl sm:text-3xl font-bold text-forest leading-tight mb-2">
+          Tu Mapa de Frenado Financiero
+        </h2>
+        <p class="text-sm text-charcoal/75 leading-relaxed">
+          Este es el patrón inconsciente que hoy tiene mayor peso en la forma en que recibes, cobras, administras o dejas ir el dinero.
+        </p>
+      </div>
+
+      <!-- Tarjeta Principal: Herida Dominante -->
+      <div id="dominant-card" class="bg-white border-2 border-forest rounded-2xl p-5 sm:p-7 shadow-sm">
+        <!-- Se llena dinámicamente -->
+      </div>
+
+      <!-- Desglose Visual de las 5 Heridas -->
+      <div class="bg-white border border-sand rounded-2xl p-5 sm:p-7 shadow-sm">
+        <h3 class="font-serif text-xl font-bold text-forest mb-1">
+          Comparativa de tus 5 Frenos Invisibles
+        </h3>
+        <p class="text-xs text-charcoal/65 mb-5">
+          Escala de 10 a 50 puntos por patrón · Pasa de lo leve (10–19) a freno dominante (40–50).
+        </p>
+
+        <div id="bars-container" class="space-y-4">
+          <!-- Se llena dinámicamente -->
+        </div>
+
+        <!-- Leyenda de niveles -->
+        <div class="mt-6 pt-4 border-t border-sand grid grid-cols-2 sm:grid-cols-4 gap-2 text-[11px]">
+          <div class="flex items-center gap-1.5">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-600 shrink-0"></span>
+            <span class="text-charcoal/75">10–19: Leve</span>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <span class="w-2.5 h-2.5 rounded-full bg-amber-500 shrink-0"></span>
+            <span class="text-charcoal/75">20–29: Moderada</span>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <span class="w-2.5 h-2.5 rounded-full bg-orange-600 shrink-0"></span>
+            <span class="text-charcoal/75">30–39: Significativa</span>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <span class="w-2.5 h-2.5 rounded-full bg-rose-800 shrink-0"></span>
+            <span class="text-charcoal/75">40–50: Muy intensa</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Acciones Finales -->
+      <div class="bg-white border border-sand rounded-2xl p-5 sm:p-6 shadow-sm space-y-3">
+        <button
+          id="btn-copy"
+          type="button"
+          class="w-full py-3.5 px-5 rounded-xl bg-forest hover:bg-forestLight text-white font-semibold text-sm sm:text-base shadow-sm transition flex items-center justify-center gap-2 cursor-pointer"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3" />
+          </svg>
+          <span>Copiar resumen de mi diagnóstico</span>
+        </button>
+
+        <!-- Mensaje de confirmación al copiar (sin alert) -->
+        <div
+          id="copy-feedback"
+          class="hidden text-center text-xs font-medium text-forest bg-emerald-50 border border-emerald-200 rounded-xl py-2.5 px-3"
+        >
+          Resumen copiado. Pégalo en la primera página de tu Diario de Sanación Financiera.
+        </div>
+
+        <button
+          id="btn-restart"
+          type="button"
+          class="w-full py-3 px-5 rounded-xl border border-sand bg-cream hover:bg-sand/50 text-charcoal font-medium text-sm transition flex items-center justify-center gap-2 cursor-pointer"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+          </svg>
+          <span>Reiniciar escáner</span>
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="w-full border-t border-sand bg-white/60 py-5 px-4 mt-6">
+    <div class="max-w-xl mx-auto text-center">
+      <p class="text-xs font-semibold text-forest">Carlos Luna · Método MAPA</p>
+      <p class="text-[11px] text-charcoal/55 mt-1">
+        Herramienta educativa de autoconocimiento financiero y emocional. No sustituye asesoría financiera o psicológica profesional.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Textarea oculto para copia confiable en cualquier dispositivo o iFrame -->
+  <textarea id="clipboard-helper" class="sr-only" aria-hidden="true"></textarea>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // =========================================================================
+      // 1. BANCO DE DATOS: 5 BLOQUES NEUTROS Y 50 AFIRMACIONES (10 POR HERIDA)
+      // =========================================================================
+      const WOUNDS_DATA = {
+        rechazo: {
+          key: 'rechazo',
+          name: 'Herida de Rechazo',
+          shortTag: 'Desvalorización y miedo a no ser suficiente',
+          blockTitle: 'Bloque 1 de 5: Relación con el merecimiento',
+          manifestation:
+            'Tiendes a cobrar por debajo de lo que vale tu trabajo, minimizas tus logros y sientes incomodidad cuando alguien reconoce o paga bien tu esfuerzo. A menudo te deshaces rápido del dinero que entra porque inconscientemente sientes que no mereces conservarlo.',
+          unconsciousPattern:
+            'Creencia profunda de "si pido lo justo o brillo económicamente, me van a rechazar o dejar de querer". Prefieres hacerte invisible financieramente antes que arriesgarte a un "no".',
+          ebookRoute: 'Capítulo 1 del Ebook: "La Herida de Rechazo y el Síndrome de No Merecer"',
+          workbookRoute: 'Ejercicios 1 al 5 del Workbook (Inventario de desvalorización y anclaje de tarifa justa)',
+          questions: [
+            'Me cuesta ponerle un precio justo a mi trabajo o servicios por temor a que me digan que es caro.',
+            'Cuando recibo un ingreso extra o buen pago, siento una incomodidad sutil o necesidad de gastarlo rápido.',
+            'Suelo pensar que otras personas con menos preparación ganan más que yo sin sentir culpa.',
+            'Evito pedir aumentos, mejores condiciones o cobrar adeudos para no generar rechazo o conflicto.',
+            'Siento que tener abundancia económica podría alejarme de mi familia o de mi círculo cercano.',
+            'Minimizo mis habilidades o conocimientos cuando hablo de lo que sé hacer para generar dinero.',
+            'Cuando una oportunidad financiera grande se acerca, encuentro excusas para postergarla o frenarme.',
+            'Me resulta más fácil regalar mi tiempo o dar descuentos antes que sostener mi tarifa completa.',
+            'En el fondo siento que el éxito financiero es para otro tipo de personas, no tanto para alguien como yo.',
+            'Después de lograr un avance económico, algo ocurre o tomo una decisión que me devuelve al punto de partida.'
+          ]
+        },
+        abandono: {
+          key: 'abandono',
+          name: 'Herida de Abandono',
+          shortTag: 'Miedo a la escasez y dependencia emocional/económica',
+          blockTitle: 'Bloque 2 de 5: Seguridad y respaldo',
+          manifestation:
+            'Vives con una ansiedad de fondo respecto a quedarte sin respaldo, o bien delegas tus decisiones financieras esperando que alguien más te resuelva. Puedes oscilar entre retener con angustia o gastar buscando llenar vacíos de soledad.',
+          unconsciousPattern:
+            'Asociación inconsciente entre "tener que sostenerme solo" y "sentirme desprotegido". El dinero se convierte en un termómetro de compañía o abandono.',
+          ebookRoute: 'Capítulo 2 del Ebook: "La Herida de Abandono y el Miedo a Quedarte Sin Nada"',
+          workbookRoute: 'Ejercicios 6 al 10 del Workbook (Construcción de piso financiero seguro y autonomía)',
+          questions: [
+            'Siento angustia constante de que en cualquier momento se acabe el dinero y nadie me pueda respaldar.',
+            'Me cuesta tomar decisiones financieras por mi cuenta sin pedir aprobación o consejo a varias personas.',
+            'A veces compro cosas que no necesito cuando me siento solo, triste o emocionalmente agotado.',
+            'He permanecido en trabajos, acuerdos o negocios mal pagados por miedo a quedarme sin nada seguro.',
+            'Postergo revisar mis estados de cuenta o deudas porque me abruma sentir que no tengo apoyo.',
+            'Tiendo a ayudar económicamente a otros más allá de mis posibilidades para asegurarme de que no se alejen.',
+            'Cuando pienso en ahorrar o invertir a largo plazo, siento que es demasiado difícil hacerlo solo.',
+            'Siento un vacío en el estómago cuando veo bajar el saldo de mi cuenta, aunque tenga gastos cubiertos.',
+            'Espero inconscientemente que una pareja, familiar o golpe de suerte venga a estabilizar mis finanzas.',
+            'Me cuesta decir "no puedo pagarlo ahora" por temor a quedar fuera o perder pertenencia en un grupo.'
+          ]
+        },
+        humillacion: {
+          key: 'humillacion',
+          name: 'Herida de Humillación',
+          shortTag: 'Culpa al disfrutar, vergüenza y carga con deudas ajenas',
+          blockTitle: 'Bloque 3 de 5: Límites y culpa al gastar/cobrar',
+          manifestation:
+            'Sientes culpa cada vez que gastas algo en ti mismo, pero cargas sin chistar gastos, favores o deudas de otras personas. Te da vergüenza hablar abiertamente de dinero y sueles sabotear tus finanzas poniéndote siempre al final de la fila.',
+          unconsciousPattern:
+            'Creencia de que "disfrutar el dinero para mí es egoísta o indigno" y que debes sacrificarte económicamente para demostrar que eres buena persona.',
+          ebookRoute: 'Capítulo 3 del Ebook: "La Herida de Humillación: Culpa, Vergüenza y Autosacrificio"',
+          workbookRoute: 'Ejercicios 11 al 15 del Workbook (Desactivación de culpa al disfrutar y corte de rescate ajeno)',
+          questions: [
+            'Siento culpa o remordimiento cuando compro algo exclusivamente para mi gusto o bienestar.',
+            'Termino pagando cuentas, favores o emergencias de familiares y amigos aunque yo quede apretado.',
+            'Me da vergüenza hablar de cuánto gano, cuánto debo o negociar condiciones económicas frente a otros.',
+            'Siento que debo trabajar el doble o sufrir para sentir que el dinero que gano es "honrado".',
+            'Cuando tengo un dinero guardado, aparece una urgencia de alguien cercano y termino usándolo ahí.',
+            'Me cuesta disfrutar una compra o salida porque mi mente está calculando cuánto costó y sintiendo culpa.',
+            'He aceptado tratos económicos desventajosos para evitar parecer ambicioso o interesado.',
+            'Escondo o minimizo mis compras ante otras personas para no sentirme juzgado por cómo gasto.',
+            'Siento que si me va muy bien económicamente, otros podrían pensar mal de mí o criticarme.',
+            'Me pongo siempre al último lugar cuando reparto mi presupuesto mensual.'
+          ]
+        },
+        traicion: {
+          key: 'traicion',
+          name: 'Herida de Traición',
+          shortTag: 'Hipercontrol, desconfianza y miedo a ser estafado',
+          blockTitle: 'Bloque 4 de 5: Control y desconfianza',
+          manifestation:
+            'Necesitas tener el control absoluto de cada peso, te cuesta delegar o asociarte por miedo a que te engañen, y pierdes oportunidades de crecimiento por desconfianza. A veces aparentas solvencia o fortaleza económica aunque por dentro estés bajo mucha presión.',
+          unconsciousPattern:
+            'Convicción de que "si suelto el control o confío en alguien con dinero, me van a fallar o aprovecharse de mí".',
+          ebookRoute: 'Capítulo 4 del Ebook: "La Herida de Traición: Hipercontrol y Desconfianza Financiera"',
+          workbookRoute: 'Ejercicios 16 al 19 del Workbook (Sistemas de confianza inteligente y delegación segura)',
+          questions: [
+            'Me cuesta muchísimo delegar tareas o asociarme en proyectos porque temo que me fallen o me engañen.',
+            'Reviso con desconfianza cobros, acuerdos o propuestas, esperando encontrar algún truco oculto.',
+            'Prefiero cargar con toda la responsabilidad económica antes que depender de la palabra de alguien más.',
+            'Siento necesidad de proyectar que tengo todo resuelto financieramente, aunque esté pasando por apuros.',
+            'He dejado pasar inversiones o alianzas buenas por exceso de análisis y temor a perder el control.',
+            'Me cuesta pedir ayuda o asesoría financiera porque siento que nadie cuidará mi dinero como yo.',
+            'Cuando alguien me queda mal con un pago o compromiso económico, me cuesta mucho soltar el enojo.',
+            'Uso el dinero como una forma de mantener independencia total y no deberle nada a nadie nunca.',
+            'Siento tensión física cuando no tengo visibilidad exacta de cada movimiento o gasto en mi entorno.',
+            'Me resulta difícil disfrutar el presente económico porque estoy anticipando posibles crisis o fallas.'
+          ]
+        },
+        injusticia: {
+          key: 'injusticia',
+          name: 'Herida de Injusticia',
+          shortTag: 'Rigidez, autoexigencia extrema y esfuerzo sin disfrute',
+          blockTitle: 'Bloque 5 de 5: Autoexigencia y esfuerzo',
+          manifestation:
+            'Trabajas con una exigencia altísima y disciplina férrea, pero sientes que el esfuerzo nunca se traduce en ligereza ni proporción justa. Eres muy duro contigo cuando cometes un error financiero y te cuesta permitirte recibir con facilidad.',
+          unconsciousPattern:
+            'Regla interna rígida de "todo tiene que costarme sudor y perfección; si llega fácil o me equivoco, no está bien".',
+          ebookRoute: 'Capítulo 5 del Ebook: "La Herida de Injusticia: Rigidez, Perfeccionismo y Esfuerzo Sin Rendimiento"',
+          workbookRoute: 'Ejercicios 20 al 24 del Workbook (Flexibilización financiera y permiso para recibir)',
+          questions: [
+            'Siento que trabajo muchísimo y cumplo con todo, pero mi esfuerzo no se refleja proporcionalmente en mi bolsillo.',
+            'Me juzgo con mucha dureza cuando cometo un error financiero o hago un gasto fuera de presupuesto.',
+            'Creo que si un ingreso llega con relativa facilidad, algo no está bien o no tiene el mismo valor.',
+            'Me cuesta descansar o desconectarme sin sentir que estoy perdiendo tiempo productivo o dinero.',
+            'Tiendo a ser muy estricto con mis reglas de gasto, pero de pronto exploto y hago una compra impulsiva.',
+            'Me frustra profundamente ver que personas menos disciplinadas obtienen mejores resultados económicos.',
+            'Postergo lanzar un proyecto o cobrar un servicio hasta que esté "100% perfecto".',
+            'Me cuesta aceptar regalos, invitaciones o apoyo económico sin sentir la obligación inmediata de devolverlo.',
+            'Siento que la vida financiera es una lucha constante donde hay que esforzarse al máximo para apenas avanzar.',
+            'Rara vez celebro mis metas económicas porque inmediatamente me exijo el siguiente nivel.'
+          ]
+        }
+      };
+
+      const WOUND_ORDER = ['rechazo', 'abandono', 'humillacion', 'traicion', 'injusticia'];
+
+      // Aplanar las 50 preguntas conservando su herida y bloque
+      const QUESTIONS = [];
+      WOUND_ORDER.forEach((woundKey, blockIdx) => {
+        const w = WOUNDS_DATA[woundKey];
+        w.questions.forEach((text, qIdx) => {
+          QUESTIONS.push({
+            index: QUESTIONS.length,
+            woundKey: woundKey,
+            blockNumber: blockIdx + 1,
+            blockTitle: w.blockTitle,
+            text: text
+          });
+        });
+      });
+
+      const SCALE_OPTIONS = [
+        { value: 1, label: 'Nunca', desc: 'No me ocurre' },
+        { value: 2, label: 'Raramente', desc: 'Muy pocas veces' },
+        { value: 3, label: 'A veces', desc: 'En ciertas situaciones' },
+        { value: 4, label: 'Frecuentemente', desc: 'Me pasa seguido' },
+        { value: 5, label: 'Siempre', desc: 'Es un patrón constante' }
+      ];
+
+      // =========================================================================
+      // 2. ESTADO DE LA APLICACIÓN
+      // =========================================================================
+      let currentIndex = 0;
+      let answers = new Array(QUESTIONS.length).fill(null);
+      let isTransitioning = false;
+
+      // =========================================================================
+      // 3. REFERENCIAS DOM
+      // =========================================================================
+      const screenWelcome = document.getElementById('screen-welcome');
+      const screenQuiz = document.getElementById('screen-quiz');
+      const screenResults = document.getElementById('screen-results');
+
+      const userNameInput = document.getElementById('user-name');
+      const btnStart = document.getElementById('btn-start');
+      const btnDemo = document.getElementById('btn-demo');
+      const btnPrev = document.getElementById('btn-prev');
+      const btnCopy = document.getElementById('btn-copy');
+      const btnRestart = document.getElementById('btn-restart');
+
+      const blockLabel = document.getElementById('block-label');
+      const progressCounter = document.getElementById('progress-counter');
+      const progressBar = document.getElementById('progress-bar');
+      const questionNumberBadge = document.getElementById('question-number-badge');
+      const questionText = document.getElementById('question-text');
+      const optionsContainer = document.getElementById('options-container');
+
+      const resultGreeting = document.getElementById('result-greeting');
+      const resultDate = document.getElementById('result-date');
+      const dominantCard = document.getElementById('dominant-card');
+      const barsContainer = document.getElementById('bars-container');
+      const copyFeedback = document.getElementById('copy-feedback');
+      const clipboardHelper = document.getElementById('clipboard-helper');
+
+      // =========================================================================
+      // 4. FUNCIONES DE NAVEGACIÓN Y RENDERIZADO
+      // =========================================================================
+      function showScreen(screenToShow) {
+        screenWelcome.classList.add('hidden');
+        screenQuiz.classList.add('hidden');
+        screenResults.classList.add('hidden');
+
+        screenToShow.classList.remove('hidden');
+        screenToShow.classList.remove('fade-in');
+        void screenToShow.offsetWidth; // Reiniciar animación
+        screenToShow.classList.add('fade-in');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      function renderQuestion() {
+        const q = QUESTIONS[currentIndex];
+        const total = QUESTIONS.length;
+        const pct = Math.round(((currentIndex + 1) / total) * 100);
+
+        blockLabel.textContent = q.blockTitle;
+        progressCounter.textContent = `Pregunta ${currentIndex + 1} de ${total} · ${pct}%`;
+        progressBar.style.width = `${pct}%`;
+        questionNumberBadge.textContent = `Afirmación #${currentIndex + 1} de ${total}`;
+        questionText.textContent = q.text;
+
+        btnPrev.disabled = currentIndex === 0;
+
+        optionsContainer.innerHTML = '';
+        const selectedValue = answers[currentIndex];
+
+        SCALE_OPTIONS.forEach((opt) => {
+          const isSelected = selectedValue === opt.value;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `option-btn w-full text-left px-4 py-3.5 rounded-xl border flex items-center justify-between cursor-pointer ${
+            isSelected
+              ? 'bg-forest text-white border-forest shadow-sm'
+              : 'bg-cream/60 hover:bg-goldSoft/60 text-charcoal border-sand'
+          }`;
+
+          btn.innerHTML = `
+            <div class="flex items-center gap-3">
+              <span class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-bold shrink-0 ${
+                isSelected ? 'bg-white text-forest' : 'bg-white border border-sand text-forest'
+              }">
+                ${opt.value}
+              </span>
+              <div>
+                <div class="font-semibold text-sm sm:text-base leading-tight">${opt.label}</div>
+                <div class="text-[11px] ${isSelected ? 'text-white/80' : 'text-charcoal/60'}">${opt.desc}</div>
+              </div>
+            </div>
+            <div class="w-5 h-5 rounded-full border flex items-center justify-center shrink-0 ${
+              isSelected ? 'border-white bg-white' : 'border-sand bg-white'
+            }">
+              ${isSelected ? '<span class="w-2.5 h-2.5 rounded-full bg-forest"></span>' : ''}
+            </div>
+          `;
+
+          btn.addEventListener('click', () => handleSelectOption(opt.value));
+          optionsContainer.appendChild(btn);
+        });
+      }
+
+      function handleSelectOption(value) {
+        if (isTransitioning) return;
+        isTransitioning = true;
+
+        answers[currentIndex] = value;
+        renderQuestion();
+
+        setTimeout(() => {
+          isTransitioning = false;
+          if (currentIndex < QUESTIONS.length - 1) {
+            currentIndex++;
+            renderQuestion();
+          } else {
+            renderResults();
+            showScreen(screenResults);
+          }
+        }, 180);
+      }
+
+      // =========================================================================
+      // 5. CÁLCULO Y RENDERIZADO DE RESULTADOS
+      // =========================================================================
+      function getIntensityMeta(score) {
+        if (score <= 19) {
+          return {
+            label: 'Leve / Inactiva',
+            badgeClass: 'bg-emerald-100 text-emerald-800 border-emerald-200',
+            barClass: 'bg-emerald-600'
+          };
+        }
+        if (score <= 29) {
+          return {
+            label: 'Moderada',
+            badgeClass: 'bg-amber-100 text-amber-800 border-amber-200',
+            barClass: 'bg-amber-500'
+          };
+        }
+        if (score <= 39) {
+          return {
+            label: 'Significativa',
+            badgeClass: 'bg-orange-100 text-orange-800 border-orange-200',
+            barClass: 'bg-orange-600'
+          };
+        }
+        return {
+          label: 'Muy intensa · Freno dominante',
+          badgeClass: 'bg-rose-100 text-rose-900 border-rose-200',
+          barClass: 'bg-rose-800'
+        };
+      }
+
+      function calculateScores() {
+        const totals = {
+          rechazo: 0,
+          abandono: 0,
+          humillacion: 0,
+          traicion: 0,
+          injusticia: 0
+        };
+
+        QUESTIONS.forEach((q, idx) => {
+          const val = answers[idx] || 1;
+          totals[q.woundKey] += val;
+        });
+
+        const ranked = WOUND_ORDER.map((key) => ({
+          ...WOUNDS_DATA[key],
+          score: totals[key],
+          intensity: getIntensityMeta(totals[key])
+        })).sort((a, b) => b.score - a.score);
+
+        return ranked;
+      }
+
+      let lastSummaryText = '';
+
+      function renderResults() {
+        const ranked = calculateScores();
+        const top = ranked[0];
+        const second = ranked[1];
+        const rawName = (userNameInput.value || '').trim();
+
+        // Fecha actual formateada
+        const now = new Date();
+        resultDate.textContent = now.toLocaleDateString('es-MX', {
+          day: 'numeric',
+          month: 'short',
+          year: 'numeric'
+        });
+
+        resultGreeting.textContent = rawName
+          ? `${rawName}, este es tu Mapa de Frenado Financiero`
+          : 'Tu Mapa de Frenado Financiero';
+
+        // Verificar si hay empate o segunda herida muy cercana (diferencia <= 3 puntos)
+        const hasCloseSecond = top.score - second.score <= 3 && second.score >= 25;
+        const secondaryNotice = hasCloseSecond
+          ? `<div class="mt-4 p-3.5 rounded-xl bg-goldSoft/70 border border-gold/30 text-xs text-charcoal leading-relaxed">
+               <strong>Nota importante:</strong> Tienes una segunda huella muy cercana: <strong>${second.name} (${second.score}/50 pts)</strong>. Trabaja primero tu freno principal y luego revisa su capítulo en el Ebook.
+             </div>`
+          : '';
+
+        dominantCard.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <span class="text-xs font-bold uppercase tracking-wider text-gold">Tu Freno Invisible Principal</span>
+            <span class="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold border ${top.intensity.badgeClass}">
+              ${top.score} / 50 pts · ${top.intensity.label}
+            </span>
+          </div>
+
+          <h3 class="font-serif text-2xl sm:text-3xl font-bold text-forest mb-1">
+            ${top.name}
+          </h3>
+          <p class="text-xs sm:text-sm font-medium text-charcoal/70 mb-5">
+            ${top.shortTag}
+          </p>
+
+          <div class="space-y-4 text-sm text-charcoal/85 leading-relaxed">
+            <div class="p-4 rounded-xl bg-cream border border-sand">
+              <h4 class="font-bold text-forest text-xs uppercase tracking-wider mb-1.5">
+                Cómo se manifiesta en tus ingresos, cobros y gastos
+              </h4>
+              <p>${top.manifestation}</p>
+            </div>
+
+            <div class="p-4 rounded-xl bg-cream border border-sand">
+              <h4 class="font-bold text-forest text-xs uppercase tracking-wider mb-1.5">
+                Qué patrón inconsciente está operando
+              </h4>
+              <p>${top.unconsciousPattern}</p>
+            </div>
+
+            <div class="p-4 rounded-xl bg-forest text-white">
+              <h4 class="font-bold text-gold text-xs uppercase tracking-wider mb-2">
+                Tu Ruta de Acción Exacta en el Kit Digital
+              </h4>
+              <ul class="space-y-2 text-xs sm:text-sm">
+                <li class="flex items-start gap-2">
+                  <span class="text-gold font-bold">1.</span>
+                  <span><strong>Lectura prioritaria:</strong> ${top.ebookRoute}.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-gold font-bold">2.</span>
+                  <span><strong>Práctica inmediata:</strong> ${top.workbookRoute}.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-gold font-bold">3.</span>
+                  <span><strong>Registro diario:</strong> Anota este resultado en tu <em>Diario de Sanación Financiera Emocional</em> antes de tu próxima decisión de gasto o cobro.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          ${secondaryNotice}
+        `;
+
+        // Renderizar barras comparativas en el orden clásico de las 5 heridas
+        barsContainer.innerHTML = '';
+        WOUND_ORDER.forEach((key) => {
+          const item = ranked.find((r) => r.key === key);
+          const pct = Math.round((item.score / 50) * 100);
+          const isDominant = item.key === top.key;
+
+          const row = document.createElement('div');
+          row.className = `p-3.5 rounded-xl border ${
+            isDominant ? 'bg-goldSoft/35 border-gold/50' : 'bg-cream/50 border-sand'
+          }`;
+
+          row.innerHTML = `
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              <div class="flex items-center gap-2">
+                <span class="font-semibold text-sm text-charcoal">${item.name}</span>
+                ${
+                  isDominant
+                    ? '<span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-forest text-white">Dominante</span>'
+                    : ''
+                }
+              </div>
+              <span class="text-xs font-bold text-forest">${item.score} / 50</span>
+            </div>
+            <div class="w-full h-2.5 bg-white rounded-full overflow-hidden border border-sand mb-1.5">
+              <div class="h-full ${item.intensity.barClass} rounded-full transition-all duration-500" style="width: ${pct}%;"></div>
+            </div>
+            <div class="flex items-center justify-between text-[11px] text-charcoal/65">
+              <span>${item.shortTag}</span>
+              <span class="font-medium">${item.intensity.label}</span>
+            </div>
+          `;
+          barsContainer.appendChild(row);
+        });
+
+        // Preparar texto limpio para copiar al portapapeles
+        const breakdownLines = WOUND_ORDER.map((key) => {
+          const item = ranked.find((r) => r.key === key);
+          return `- ${item.name}: ${item.score}/50 (${item.intensity.label})`;
+        }).join('\n');
+
+        lastSummaryText = [
+          `ESCÁNER DE HERIDAS DEL DINERO${rawName ? ' — ' + rawName.toUpperCase() : ''}`,
+          `Fecha: ${resultDate.textContent}`,
+          ``,
+          `FRENO INVISIBLE PRINCIPAL: ${top.name} (${top.score}/50 pts · ${top.intensity.label})`,
+          hasCloseSecond ? `SEGUNDA HUELLA CERCANA: ${second.name} (${second.score}/50 pts)` : null,
+          ``,
+          `DESGLOSE GENERAL:`,
+          breakdownLines,
+          ``,
+          `MI RUTA EN EL KIT DIGITAL:`,
+          `• Ebook: ${top.ebookRoute}`,
+          `• Workbook: ${top.workbookRoute}`,
+          ``,
+          `Diagnóstico realizado con el Kit "El freno invisible que hace que el dinero se te escape" · Carlos Luna`
+        ]
+          .filter((line) => line !== null)
+          .join('\n');
+
+        copyFeedback.classList.add('hidden');
+      }
+
+      // =========================================================================
+      // 6. EVENTOS DE INTERACCIÓN
+      // =========================================================================
+      btnStart.addEventListener('click', () => {
+        currentIndex = 0;
+        answers = new Array(QUESTIONS.length).fill(null);
+        renderQuestion();
+        showScreen(screenQuiz);
+      });
+
+      btnDemo.addEventListener('click', () => {
+        // Genera respuestas realistas con una herida dominante clara para demostración
+        const demoBiasWound = WOUND_ORDER[Math.floor(Math.random() * WOUND_ORDER.length)];
+        answers = QUESTIONS.map((q) => {
+          if (q.woundKey === demoBiasWound) {
+            return Math.floor(Math.random() * 2) + 4; // 4 o 5
+          }
+          return Math.floor(Math.random() * 3) + 1; // 1, 2 o 3
+        });
+        renderResults();
+        showScreen(screenResults);
+      });
+
+      btnPrev.addEventListener('click', () => {
+        if (currentIndex > 0 && !isTransitioning) {
+          currentIndex--;
+          renderQuestion();
+        }
+      });
+
+      btnCopy.addEventListener('click', () => {
+        try {
+          clipboardHelper.value = lastSummaryText;
+          clipboardHelper.classList.remove('sr-only');
+          clipboardHelper.select();
+          clipboardHelper.setSelectionRange(0, 99999);
+          document.execCommand('copy');
+          clipboardHelper.classList.add('sr-only');
+
+          copyFeedback.classList.remove('hidden');
+        } catch (err) {
+          copyFeedback.textContent = 'No se pudo copiar automáticamente; selecciona el texto manualmente.';
+          copyFeedback.classList.remove('hidden');
+        }
+      });
+
+      btnRestart.addEventListener('click', () => {
+        currentIndex = 0;
+        answers = new Array(QUESTIONS.length).fill(null);
+        showScreen(screenWelcome);
+      });
+    })();
+  </script>
+</body>
+</html>
